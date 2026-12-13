@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Krrish! 🎂❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<canvas id="confetti"></canvas>
+<canvas id="fireworks"></canvas>
+<div id="balloons"></div>
+
+<div class="container">
+
+  <!-- SLIDE 1 -->
+  <div class="slide active">
+    <div class="emoji">🎂🎈</div>
+    <h1>Happy Birthday Krrish! ❤️</h1>
+    <p class="emotional">
+      Today is all about you!<br>
+      Someone really special deserves<br>
+      the biggest smile today. 💗
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- SLIDE 2 -->
+  <div class="slide">
+    <div class="emoji">🎉✨</div>
+    <h2>Let the celebration begin!</h2>
+    <p>
+      Your special day is finally here.<br>
+      Forget everything else,<br>
+      smile a little more and enjoy! 🥳
+    </p>
+    <button class="arrow-btn" onclick="startMusic(); tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- PHOTO 1 -->
+  <div class="slide">
+    <img src="photo1.jpg" class="big-photo" alt="Krrish">
+    <p class="message">
+      That smile of yours<br>
+      is one of my favourite things. ❤️
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- PHOTO 2 -->
+  <div class="slide">
+    <img src="photo2.jpg" class="big-photo" alt="Favourite memory">
+    <p class="message">
+      Every little moment with you<br>
+      becomes a beautiful memory. 💕
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- PHOTO 3 -->
+  <div class="slide">
+    <img src="photo3.jpg" class="big-photo" alt="Special memory">
+    <p class="message">
+      Keep being the amazing person<br>
+      you are. Never change! 🫶
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- SLIDE 6 -->
+  <div class="slide">
+    <div class="emoji">🌷💗</div>
+    <h2>A Little Wish For You</h2>
+    <p class="message">
+      May your life be filled with<br>
+      endless happiness, crazy adventures<br>
+      and beautiful surprises. ✨
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- SLIDE 7 -->
+  <div class="slide">
+    <div class="emoji">🥹❤️</div>
+    <h2>Always Remember</h2>
+    <p class="message">
+      You deserve all the love,<br>
+      happiness and good things<br>
+      this world has to offer.
+    </p>
+    <button class="arrow-btn" onclick="tapBlast(); nextSlide()">➜</button>
+  </div>
+
+  <!-- FINAL SLIDE -->
+  <div class="slide">
+    <div class="emoji">🎂❤️🎉</div>
+    <h1 class="final-title">Happiest Birthday Krrish!</h1>
+
+    <p class="final-text">
+      Keep Smiling, Keep Shining.<br>
+      Lots of happiness always! 💗
+    </p>
+
+    <div class="signature-bottom">
+      With Love ❤️
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
